@@ -9,7 +9,7 @@ Repositorio público con los instaladores oficiales de las aplicaciones de **Wav
 | MoleWave | 0.2.38 | [MoleWave-0.2.38-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/molewave-v0.2.38/MoleWave-0.2.38-Setup.exe) |
 | PeerWave | 1.7.3 | [PeerWave-1.7.3-setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/peerwave-v1.7.3/PeerWave-1.7.3-setup.exe) |
 | ChaffWave | 0.2.1 | [ChaffWave-0.2.1-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/chaffwave-v0.2.1/ChaffWave-0.2.1-Setup.exe) |
-| SurgeonWave | 0.1.1 | [Descargar (2 partes)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.1) |
+| SurgeonWave | 0.1.1 | [SurgeonWave-0.1.1-amd64.7z.001](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/surgeonwave-v0.1.1/SurgeonWave-0.1.1-amd64.7z.001) · [SurgeonWave-0.1.1-amd64.7z.002](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/surgeonwave-v0.1.1/SurgeonWave-0.1.1-amd64.7z.002) |
 
 Cada versión está en la sección **Releases** de este repositorio, con su archivo de sumas SHA-256.
 
