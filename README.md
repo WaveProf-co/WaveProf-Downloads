@@ -6,16 +6,18 @@ Repositorio público con los instaladores oficiales de las aplicaciones de **Wav
 
 | App | Versión | Instalador |
 | --- | --- | --- |
-| MoleWave | 0.2.36 | [MoleWave-0.2.36-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/molewave-v0.2.36/MoleWave-0.2.36-Setup.exe) |
+| MoleWave | 0.2.38 | [MoleWave-0.2.38-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/molewave-v0.2.38/MoleWave-0.2.38-Setup.exe) |
 | PeerWave | 1.7.3 | [PeerWave-1.7.3-setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/peerwave-v1.7.3/PeerWave-1.7.3-setup.exe) |
-| ChaffWave | 0.2.0 | [ChaffWave-0.2.0-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/chaffwave-v0.2.0/ChaffWave-0.2.0-Setup.exe) |
+| ChaffWave | 0.2.1 | [ChaffWave-0.2.1-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/chaffwave-v0.2.1/ChaffWave-0.2.1-Setup.exe) |
+| SurgeonWave | 0.1.1 | [Descargar (2 partes)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.1) |
 
 Cada versión está en la sección **Releases** de este repositorio, con su archivo de sumas SHA-256.
 
 ## Versiones conservadas
 
-- **MoleWave**: [0.2.36](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.36) (última), [0.2.35 (estable)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.35), [0.2.34](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.34), [0.2.33](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.33), [0.2.32](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.32).
+- **MoleWave**: [0.2.38](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.38) (última), [0.2.37](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.37), [0.2.36](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.36), [0.2.35 (estable)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.35), [0.2.34](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.34), [0.2.33](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.33), [0.2.32](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/molewave-v0.2.32).
 - **PeerWave**: [1.7.3](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/peerwave-v1.7.3) (última), [1.7.2 (estable)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/peerwave-v1.7.2).
-- **ChaffWave**: [0.2.0 (estable)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/chaffwave-v0.2.0).
+- **ChaffWave**: [0.2.1](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/chaffwave-v0.2.1) (última), [0.2.0 (estable)](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/chaffwave-v0.2.0).
+- **SurgeonWave**: [0.1.1](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.1) (última), [0.1.0](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.0).
 
 Web oficial: https://waveprof.pages.dev
