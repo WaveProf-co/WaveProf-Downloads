@@ -12,6 +12,7 @@ Repositorio público con los instaladores oficiales de las aplicaciones de **Wav
 | eHorseWave | 0.4.5 | [eHorseWave-0.4.5-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/ehorsewave-v0.4.5/eHorseWave-0.4.5-Setup.exe) · [eHorseWave-0.4.5-Windows-x64.zip](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/ehorsewave-v0.4.5/eHorseWave-0.4.5-Windows-x64.zip) |
 | SurgeonWave | 0.1.3 | [SurgeonWave-0.1.3-amd64.7z.001](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/surgeonwave-v0.1.3/SurgeonWave-0.1.3-amd64.7z.001) · [SurgeonWave-0.1.3-amd64.7z.002](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/surgeonwave-v0.1.3/SurgeonWave-0.1.3-amd64.7z.002) |
 | MyfilesWave | 0.2.0 | [MyfilesWave-0.2.0.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/myfileswave-v0.2.0/MyfilesWave-0.2.0.exe) · [MyfilesWave-0.2.0-Windows-x64.zip](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/myfileswave-v0.2.0/MyfilesWave-0.2.0-Windows-x64.zip) |
+| TorrentWave | 0.1.0 | [TorrentWave-0.1.0-Setup.exe](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/torrentwave-v0.1.0/TorrentWave-0.1.0-Setup.exe) · [TorrentWave-0.1.0-Windows-x64.zip](https://github.com/WaveProf-co/WaveProf-Downloads/releases/download/torrentwave-v0.1.0/TorrentWave-0.1.0-Windows-x64.zip) |
 
 Cada versión está en la sección **Releases** de este repositorio, con su archivo de sumas SHA-256.
 
@@ -25,5 +26,6 @@ Los archivos comprimidos (.zip, .rar y .7z) se descomprimen con la contraseña `
 - **eHorseWave**: [0.4.5](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/ehorsewave-v0.4.5) (última), [0.4.4](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/ehorsewave-v0.4.4), [0.4.3](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/ehorsewave-v0.4.3).
 - **SurgeonWave**: [0.1.3](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.3) (última), [0.1.2](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.2), [0.1.1](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.1), [0.1.0](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/surgeonwave-v0.1.0).
 - **MyfilesWave**: [0.2.0](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/myfileswave-v0.2.0) (última), [0.1.0](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/myfileswave-v0.1.0).
+- **TorrentWave**: [0.1.0](https://github.com/WaveProf-co/WaveProf-Downloads/releases/tag/torrentwave-v0.1.0) (última).
 
 Web oficial: https://waveprof.pages.dev
